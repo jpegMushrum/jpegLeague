@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/auth.css">
+    <script src="js/auth.js" defer></script>
+    <title>JL Authentication</title>
+</head>
+<body>
+<header>
+    <img id="logo" src="pics/day_logo.png" alt="logo.png" width="100">
+    <article> Jpeg League — прикольный обзорщик профиля </article>
+    <img id="auth_icon" src="pics/day_authorize.png" alt="authorize.png" width="75">
+</header>
+
+<main>
+    <section class="auth_section">
+        <h2>Вход в Jpeg League</h2>
+
+        <form id="auth_form">
+            <label for="username">Логин или Email:</label>
+            <input type="text" id="username" name="username" required placeholder="Введите логин">
+
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required placeholder="Введите пароль">
+
+            <div class="auth_buttons">
+                <button type="submit" id="login_btn">Войти</button>
+                <button type="button" id="register_btn">Регистрация</button>
+            </div>
+
+            <p id="auth_message" class="hidden"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <article class="page_load">
+        <h3> Page load in JavaScript:</h3>
+        <p id="page_load_time"></p>
+    </article>
+    <article>
+        <p> Никакие права не защищены. </p>
+        <p> Наши контакты: <a href="https://t.me/jpegmushrum">@jpegMushrum</a></p>
+        <p> Ссылка на закрытый репозиторий: <a href="https://github.com/is-web-y27/m3300-gribov-front">m3300-gribov-front</a></p>
+    </article>
+</footer>
+</body>
+</html>

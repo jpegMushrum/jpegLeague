@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <title>Jpeg League</title>
+</head>
+<body>
+    <header>
+        <img id="logo" src="pics/day_logo.png" alt="logo.png" width="100">
+        <article> Jpeg League — прикольный обзорщик профиля </article>
+        <img id="auth_icon" src="pics/day_authorize.png" alt="authorize.png" width="75">
+    </header>
+    <main>
+        <div class="searching_tool">
+            <div class="searching_tool_input">
+                <div class="search_pair">
+                    <label for="server">Сервер:</label>
+                    <select id="server" name="server">
+                        <option>RU</option>
+                        <option>EUW</option>
+                        <option>EUNE</option>
+                        <option>NA</option>
+                    </select>
+                </div>
+
+                <div class="search_pair">
+                    <label for="nickname">Riot ID:</label>
+                    <input type="text" id="nickname" name="nickname" placeholder="Riot ID">
+                </div>
+                <button type="submit" id="search_button">Поиск</button>
+            </div>
+            <ul id="nickname_history" class="hidden"></ul>
+        </div>
+
+        <div class="content_wrapper">
+            <nav>
+                <ul>
+                    <li><a href="#profile">Профиль</a></li>
+                    <li><a href="#matches">Матчи</a></li>
+                    <li><a href="#rating">Рейтинг</a></li>
+                </ul>
+            </nav>
+
+            <section id="profile">
+                <h2>Профиль</h2>
+                <div class="profile_content">
+                    <img id="profile_icon" src="pics/temp_pic.png" alt="icon">
+
+                    <div class="profile_info">
+                        <p class="profile_name">RU • JpegMushrum</p>
+                        <p class="profile_rank">ARAM: Enjoyer</p>
+
+                        <div class="profile_mains">
+                            <h3>Топ 3 чемпионов по мастерству</h3>
+                            <ol>
+                                <li><img class="character_icon" src="pics/temp_pic.png" alt="icon"> Нидали — 700 100 pts</li>
+                                <li><img class="character_icon" src="pics/temp_pic.png" alt="icon"> Виего — 50 500 pts</li>
+                                <li><img class="character_icon" src="pics/temp_pic.png" alt="icon"> Киана — 47 800 pts</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="matches">
+                <h2>История матчей</h2>
+
+                <div class="match_card win">
+                    <div class="match_header">
+                        <h3>Матч 1</h3>
+                        <p>28:47</p>
+                        <span class="result">Победа</span>
+                    </div>
+
+                    <div class="match_row">
+                        <div class="runes">
+                            <img src="pics/temp_pic.png" alt="keystone">
+                            <img src="pics/temp_pic.png" alt="secondary">
+                        </div>
+
+                        <div class="champion">
+                            <img src="pics/temp_pic.png" alt="Qiyana">
+                            <span>Киана</span>
+                        </div>
+
+                        <div class="role">Mid</div>
+
+                        <div class="kda">12 / 3 / 9</div>
+
+                        <div class="items">
+                            <div class="item-grid">
+                                <img src="pics/temp_pic.png" alt="item">
+                                <img src="pics/temp_pic.png" alt="item">
+                                <img src="pics/temp_pic.png" alt="item">
+                                <img src="pics/temp_pic.png" alt="item">
+                                <img src="pics/temp_pic.png" alt="item">
+                                <img src="pics/temp_pic.png" alt="item">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="match_card lose">
+                    <div class="match_header">
+                        <h3>Матч 2</h3>
+                        <p>34:12</p>
+                        <span class="result">Поражение</span>
+                    </div>
+
+                    <table class="match_table">
+                        <thead>
+                        <tr>
+                            <th>Руны союзников</th>
+                            <th>Союзники</th>
+                            <th>KDA союзников</th>
+                            <th>Предметы союзников</th>
+                            <th>Предметы противников</th>
+                            <th>KDA противников</th>
+                            <th>Противники</th>
+                            <th>Руны противников</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>
+                                <div class="runes">
+                                    <img src="pics/temp_pic.png" alt="rune">
+                                    <img src="pics/temp_pic.png" alt="rune">
+                                </div>
+                            </td>
+                            <td>Гарен</td>
+                            <td>5 / 7 / 2</td>
+                            <td>
+                                <div class="item-grid">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                </div>
+                            </td>
+                            <td>
+                                <div class="item-grid">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                    <img src="pics/temp_pic.png" alt="icon">
+                                </div>
+                            </td>
+                            <td>10 / 3 / 5</td>
+                            <td>Дариус</td>
+                            <td>
+                                <div class="runes">
+                                    <img src="pics/temp_pic.png" alt="rune">
+                                    <img src="pics/temp_pic.png" alt="rune">
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>Нидали</td>
+                            <td>2 / 5 / 6</td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>6 / 2 / 8</td>
+                            <td>Виего</td>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>Ари</td>
+                            <td>3 / 4 / 5</td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>4 / 3 / 9</td>
+                            <td>Люкс</td>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>Эзреаль</td>
+                            <td>1 / 6 / 3</td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>8 / 4 / 6</td>
+                            <td>Кейтлин</td>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                        </tr>
+
+                        <tr>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>Сорака</td>
+                            <td>0 / 3 / 10</td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td><div class="item-grid"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                            <td>3 / 2 / 14</td>
+                            <td>Наутилус</td>
+                            <td><div class="runes"><img src="pics/temp_pic.png"><img src="pics/temp_pic.png"></div></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <button id="show_more"> Показать больше... </button>
+            </section>
+
+            <section id="rating">
+                <h2>Изменения рейтинга</h2>
+                <div class="rating_content">
+                    <img src="pics/temp_pic.png" alt="graph placeholder" class="rating_graph">
+
+                    <div class="rating_list_scroll">
+                        <div class="season_row"><p><strong>S25.1</strong> — Серебро I</p></div>
+                        <div class="season_row"><p><strong>S25</strong> — Серебро II</p></div>
+                        <div class="season_row"><p><strong>S24</strong> — Серебро III</p></div>
+                        <div class="season_row"><p><strong>S23</strong> — Бронза I</p></div>
+                        <div class="season_row"><p><strong>S22</strong> — Бронза II</p></div>
+                        <div class="season_row"><p><strong>S21</strong> — Бронза III</p></div>
+                        <div class="season_row"><p><strong>S20</strong> — Железо I</p></div>
+                        <div class="season_row"><p><strong>S19</strong> — Железо II</p></div>
+                        <div class="season_row"><p><strong>S18</strong> — Железо III</p></div>
+                        <div class="season_row"><p><strong>S17</strong> — Без ранга</p></div>
+                    </div>
+                </div>
+            </section>
+
+
+        </div>
+    </main>
+    <footer>
+        <article class="page_load">
+            <h3> Page load in JavaScript:</h3>
+            <p id="page_load_time"></p>
+        </article>
+        <article>
+            <p> Никакие права не защищены. </p>
+            <p> Наши контакты: <a href="https://t.me/jpegmushrum"> @jpegMushrum </a> </p>
+            <p> Ссылка на закрытый репозиторий: <a href="https://github.com/is-web-y27/m3300-gribov-front"> m3300-gribov-front </a> </p>
+        </article>
+    </footer>
+</body>
+</html>
